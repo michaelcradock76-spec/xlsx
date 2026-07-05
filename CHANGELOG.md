@@ -1,5 +1,16 @@
 # @office-kit/xlsx
 
+## 0.9.0
+
+### Minor Changes
+
+- [#100](https://github.com/office-kit/xlsx/pull/100) [`c74f9d0`](https://github.com/office-kit/xlsx/commit/c74f9d057f766a14c6dc26b41e57682d611e17ca) Thanks [@baseballyama](https://github.com/baseballyama)! - Renamed the package from `xlsx-kit` to `@office-kit/xlsx`. The old `xlsx-kit`
+  package on npm is deprecated and will receive no further releases — install
+  `@office-kit/xlsx` and update every subpath import (`xlsx-kit/io` →
+  `@office-kit/xlsx/io`, and likewise for `/streaming`, `/workbook`, `/worksheet`,
+  `/cell`, `/styles`, `/chart`, `/drawing`, `/node`, and the low-level `/xml`,
+  `/zip`, `/packaging`, `/schema` escape hatches). No runtime behaviour changed.
+
 ## 0.8.0
 
 ### Minor Changes
